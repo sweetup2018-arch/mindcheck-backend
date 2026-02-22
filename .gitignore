@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+node_modules/
+clean_dataset.csv
+cloud computing dataset.csv
