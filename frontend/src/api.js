@@ -1,4 +1,5 @@
-const BASE_URL = "https://mindcheck-api.onrender.com";
+const BASE_URL = "https://mindcheck-backend-uol1.onrender.com";
+
 export async function submitWellness(formData) {
   const response = await fetch(`${BASE_URL}/submit`, {
     method: "POST",
